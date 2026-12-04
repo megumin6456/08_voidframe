@@ -5,7 +5,8 @@ anz_voidframe_merg_vault_delay = {
 			modifier = acot_modifier_vault_delay
 			days = 360
 		}
-	} else = {
+	}
+	else = {
 		add_modifier = {
 			modifier = acot_modifier_vault_delay
 			days = 720
