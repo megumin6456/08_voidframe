@@ -413,7 +413,7 @@ zone_xhk_voidframe_museum_dm = {
         extraframe_museum
     }
 
-    include = {
+    included_buildings = {
         xeno_geology_holomuseum
         aesthetic_wonders_holomuseum
         galactic_history_holomuseum
@@ -464,7 +464,7 @@ zone_xhk_voidframe_museum_de = {
         extraframe_museum
     }
 
-    include = {
+    included_buildings = {
         xeno_geology_holomuseum
         aesthetic_wonders_holomuseum
         galactic_history_holomuseum
@@ -515,7 +515,7 @@ zone_xhk_voidframe_museum_pe = {
         extraframe_museum
     }
 
-    include = {
+    included_buildings = {
         xeno_geology_holomuseum
         aesthetic_wonders_holomuseum
         galactic_history_holomuseum
@@ -566,7 +566,7 @@ zone_xhk_voidframe_museum_se = {
         extraframe_museum
     }
 
-    include = {
+    included_buildings = {
         xeno_geology_holomuseum
         aesthetic_wonders_holomuseum
         galactic_history_holomuseum
@@ -748,7 +748,7 @@ zone_xhk_voidframe_mbrain_dm = {
         extraframe_mbrain
     }
 
-    include = {
+    included_buildings = {
         building_giga_matrioshka_brain_uplink
         building_giga_matrioshka_brain_uplink_amalgamation
         building_giga_matrioshka_brain_uplink_anti_deviancy
@@ -801,7 +801,7 @@ zone_xhk_voidframe_mbrain_de = {
         extraframe_mbrain
     }
 
-    include = {
+    included_buildings = {
         building_giga_matrioshka_brain_uplink
         building_giga_matrioshka_brain_uplink_amalgamation
         building_giga_matrioshka_brain_uplink_anti_deviancy
@@ -854,7 +854,7 @@ zone_xhk_voidframe_mbrain_pe = {
         extraframe_mbrain
     }
 
-    include = {
+    included_buildings = {
         building_giga_matrioshka_brain_uplink
         building_giga_matrioshka_brain_uplink_amalgamation
         building_giga_matrioshka_brain_uplink_anti_deviancy
@@ -906,7 +906,7 @@ zone_xhk_voidframe_mbrain_se = {
         extraframe_mbrain
     }
 
-    include = {
+    included_buildings = {
         building_giga_matrioshka_brain_uplink
         building_giga_matrioshka_brain_uplink_amalgamation
         building_giga_matrioshka_brain_uplink_anti_deviancy
@@ -960,7 +960,7 @@ zone_xhk_voidframe_necroframe_dm = {
     included_building_sets = {
         necrophage
     }
-    include = {
+    included_buildings = {
         building_necrophage_elevation_chamber
         building_necrophage_house_of_apotheosis
     }
@@ -1002,7 +1002,7 @@ zone_xhk_voidframe_necroframe_de = {
     included_building_sets = {
         necrophage
     }
-    include = {
+    included_buildings = {
         building_necrophage_elevation_chamber
         building_necrophage_house_of_apotheosis
     }
@@ -1044,7 +1044,7 @@ zone_xhk_voidframe_necroframe_pe = {
     included_building_sets = {
         necrophage
     }
-    include = {
+    included_buildings = {
         building_necrophage_elevation_chamber
         building_necrophage_house_of_apotheosis
     }
@@ -1087,7 +1087,7 @@ zone_xhk_voidframe_necroframe_se = {
     included_building_sets = {
         necrophage
     }
-    include = {
+    included_buildings = {
         building_necrophage_elevation_chamber
         building_necrophage_house_of_apotheosis
     }
